@@ -1,0 +1,942 @@
+{
+  "market": "HK",
+  "updated_at": "2026-03-06T00:15:39.126237",
+  "data": [
+    {
+      "symbol": "2388.HK",
+      "name": "2388.HK",
+      "sector": "Unknown",
+      "current_price": 245.12,
+      "periods": {
+        "1year": {
+          "change_percent": 3.16,
+          "current_price": 245.12
+        },
+        "3month": {
+          "change_percent": 1.84,
+          "current_price": 242.0
+        },
+        "1month": {
+          "change_percent": 0.53,
+          "current_price": 238.87
+        },
+        "1week": {
+          "change_percent": -0.42,
+          "current_price": 236.62
+        }
+      }
+    },
+    {
+      "symbol": "2628.HK",
+      "name": "2628.HK",
+      "sector": "Unknown",
+      "current_price": 191.1,
+      "periods": {
+        "1year": {
+          "change_percent": -6.27,
+          "current_price": 191.1
+        },
+        "3month": {
+          "change_percent": -5.01,
+          "current_price": 193.66
+        },
+        "1month": {
+          "change_percent": -3.76,
+          "current_price": 196.22
+        },
+        "1week": {
+          "change_percent": -3.51,
+          "current_price": 196.73
+        }
+      }
+    },
+    {
+      "symbol": "1171.HK",
+      "name": "1171.HK",
+      "sector": "Unknown",
+      "current_price": 59.7,
+      "periods": {
+        "1year": {
+          "change_percent": 0.39,
+          "current_price": 59.7
+        },
+        "3month": {
+          "change_percent": -0.17,
+          "current_price": 59.36
+        },
+        "1month": {
+          "change_percent": -0.73,
+          "current_price": 59.03
+        },
+        "1week": {
+          "change_percent": -1.33,
+          "current_price": 58.68
+        }
+      }
+    },
+    {
+      "symbol": "0968.HK",
+      "name": "0968.HK",
+      "sector": "Unknown",
+      "current_price": 307.52,
+      "periods": {
+        "1year": {
+          "change_percent": 23.91,
+          "current_price": 307.52
+        },
+        "3month": {
+          "change_percent": 16.93,
+          "current_price": 290.21
+        },
+        "1month": {
+          "change_percent": 9.96,
+          "current_price": 272.9
+        },
+        "1week": {
+          "change_percent": 6.37,
+          "current_price": 264.0
+        }
+      }
+    },
+    {
+      "symbol": "9988.HK",
+      "name": "阿里巴巴",
+      "sector": "Unknown",
+      "current_price": 428.95,
+      "periods": {
+        "1year": {
+          "change_percent": 14.34,
+          "current_price": 428.95
+        },
+        "3month": {
+          "change_percent": 9.97,
+          "current_price": 412.58
+        },
+        "1month": {
+          "change_percent": 5.61,
+          "current_price": 396.21
+        },
+        "1week": {
+          "change_percent": 3.24,
+          "current_price": 387.31
+        }
+      }
+    },
+    {
+      "symbol": "1821.HK",
+      "name": "1821.HK",
+      "sector": "Unknown",
+      "current_price": 197.19,
+      "periods": {
+        "1year": {
+          "change_percent": -13.36,
+          "current_price": 197.19
+        },
+        "3month": {
+          "change_percent": -10.17,
+          "current_price": 204.45
+        },
+        "1month": {
+          "change_percent": -6.98,
+          "current_price": 211.71
+        },
+        "1week": {
+          "change_percent": -5.83,
+          "current_price": 214.34
+        }
+      }
+    },
+    {
+      "symbol": "0813.HK",
+      "name": "0813.HK",
+      "sector": "Unknown",
+      "current_price": 197.19,
+      "periods": {
+        "1year": {
+          "change_percent": -13.36,
+          "current_price": 197.19
+        },
+        "3month": {
+          "change_percent": -10.17,
+          "current_price": 204.45
+        },
+        "1month": {
+          "change_percent": -6.98,
+          "current_price": 211.71
+        },
+        "1week": {
+          "change_percent": -5.83,
+          "current_price": 214.34
+        }
+      }
+    },
+    {
+      "symbol": "2266.HK",
+      "name": "2266.HK",
+      "sector": "Unknown",
+      "current_price": 260.33,
+      "periods": {
+        "1year": {
+          "change_percent": 7.37,
+          "current_price": 260.33
+        },
+        "3month": {
+          "change_percent": 4.91,
+          "current_price": 254.36
+        },
+        "1month": {
+          "change_percent": 2.44,
+          "current_price": 248.38
+        },
+        "1week": {
+          "change_percent": 0.96,
+          "current_price": 244.78
+        }
+      }
+    },
+    {
+      "symbol": "0857.HK",
+      "name": "0857.HK",
+      "sector": "Unknown",
+      "current_price": 399.87,
+      "periods": {
+        "1year": {
+          "change_percent": -17.61,
+          "current_price": 399.87
+        },
+        "3month": {
+          "change_percent": -13.26,
+          "current_price": 420.97
+        },
+        "1month": {
+          "change_percent": -8.91,
+          "current_price": 442.07
+        },
+        "1week": {
+          "change_percent": -7.22,
+          "current_price": 450.3
+        }
+      }
+    },
+    {
+      "symbol": "1548.HK",
+      "name": "1548.HK",
+      "sector": "Unknown",
+      "current_price": 191.1,
+      "periods": {
+        "1year": {
+          "change_percent": -6.27,
+          "current_price": 191.1
+        },
+        "3month": {
+          "change_percent": -5.01,
+          "current_price": 193.66
+        },
+        "1month": {
+          "change_percent": -3.76,
+          "current_price": 196.22
+        },
+        "1week": {
+          "change_percent": -3.51,
+          "current_price": 196.73
+        }
+      }
+    },
+    {
+      "symbol": "1810.HK",
+      "name": "1810.HK",
+      "sector": "Unknown",
+      "current_price": 59.7,
+      "periods": {
+        "1year": {
+          "change_percent": 0.39,
+          "current_price": 59.7
+        },
+        "3month": {
+          "change_percent": -0.17,
+          "current_price": 59.36
+        },
+        "1month": {
+          "change_percent": -0.73,
+          "current_price": 59.03
+        },
+        "1week": {
+          "change_percent": -1.33,
+          "current_price": 58.68
+        }
+      }
+    },
+    {
+      "symbol": "1038.HK",
+      "name": "1038.HK",
+      "sector": "Unknown",
+      "current_price": 197.19,
+      "periods": {
+        "1year": {
+          "change_percent": -13.36,
+          "current_price": 197.19
+        },
+        "3month": {
+          "change_percent": -10.17,
+          "current_price": 204.45
+        },
+        "1month": {
+          "change_percent": -6.98,
+          "current_price": 211.71
+        },
+        "1week": {
+          "change_percent": -5.83,
+          "current_price": 214.34
+        }
+      }
+    },
+    {
+      "symbol": "1515.HK",
+      "name": "1515.HK",
+      "sector": "Unknown",
+      "current_price": 197.19,
+      "periods": {
+        "1year": {
+          "change_percent": -13.36,
+          "current_price": 197.19
+        },
+        "3month": {
+          "change_percent": -10.17,
+          "current_price": 204.45
+        },
+        "1month": {
+          "change_percent": -6.98,
+          "current_price": 211.71
+        },
+        "1week": {
+          "change_percent": -5.83,
+          "current_price": 214.34
+        }
+      }
+    },
+    {
+      "symbol": "0001.HK",
+      "name": "0001.HK",
+      "sector": "Unknown",
+      "current_price": 410.68,
+      "periods": {
+        "1year": {
+          "change_percent": 14.21,
+          "current_price": 410.68
+        },
+        "3month": {
+          "change_percent": 9.88,
+          "current_price": 395.11
+        },
+        "1month": {
+          "change_percent": 5.55,
+          "current_price": 379.54
+        },
+        "1week": {
+          "change_percent": 3.2,
+          "current_price": 371.08
+        }
+      }
+    },
+    {
+      "symbol": "1109.HK",
+      "name": "华润置地",
+      "sector": "Unknown",
+      "current_price": 285.55,
+      "periods": {
+        "1year": {
+          "change_percent": -17.22,
+          "current_price": 285.55
+        },
+        "3month": {
+          "change_percent": -12.98,
+          "current_price": 300.19
+        },
+        "1month": {
+          "change_percent": -8.74,
+          "current_price": 314.82
+        },
+        "1week": {
+          "change_percent": -7.09,
+          "current_price": 320.5
+        }
+      }
+    },
+    {
+      "symbol": "0552.HK",
+      "name": "0552.HK",
+      "sector": "Unknown",
+      "current_price": 197.19,
+      "periods": {
+        "1year": {
+          "change_percent": -13.36,
+          "current_price": 197.19
+        },
+        "3month": {
+          "change_percent": -10.17,
+          "current_price": 204.45
+        },
+        "1month": {
+          "change_percent": -6.98,
+          "current_price": 211.71
+        },
+        "1week": {
+          "change_percent": -5.83,
+          "current_price": 214.34
+        }
+      }
+    },
+    {
+      "symbol": "2269.HK",
+      "name": "农夫山泉",
+      "sector": "Unknown",
+      "current_price": 197.29,
+      "periods": {
+        "1year": {
+          "change_percent": -15.19,
+          "current_price": 197.29
+        },
+        "3month": {
+          "change_percent": -11.5,
+          "current_price": 205.87
+        },
+        "1month": {
+          "change_percent": -7.81,
+          "current_price": 214.45
+        },
+        "1week": {
+          "change_percent": -6.43,
+          "current_price": 217.68
+        }
+      }
+    },
+    {
+      "symbol": "1088.HK",
+      "name": "1088.HK",
+      "sector": "Unknown",
+      "current_price": 117.43,
+      "periods": {
+        "1year": {
+          "change_percent": 25.2,
+          "current_price": 117.43
+        },
+        "3month": {
+          "change_percent": 17.88,
+          "current_price": 110.56
+        },
+        "1month": {
+          "change_percent": 10.55,
+          "current_price": 103.69
+        },
+        "1week": {
+          "change_percent": 6.79,
+          "current_price": 100.16
+        }
+      }
+    },
+    {
+      "symbol": "0700.HK",
+      "name": "腾讯控股",
+      "sector": "Unknown",
+      "current_price": 289.24,
+      "periods": {
+        "1year": {
+          "change_percent": 13.84,
+          "current_price": 289.24
+        },
+        "3month": {
+          "change_percent": 9.61,
+          "current_price": 278.49
+        },
+        "1month": {
+          "change_percent": 5.38,
+          "current_price": 267.75
+        },
+        "1week": {
+          "change_percent": 3.07,
+          "current_price": 261.89
+        }
+      }
+    },
+    {
+      "symbol": "2319.HK",
+      "name": "2319.HK",
+      "sector": "Unknown",
+      "current_price": 159.16,
+      "periods": {
+        "1year": {
+          "change_percent": -3.08,
+          "current_price": 159.16
+        },
+        "3month": {
+          "change_percent": -2.69,
+          "current_price": 159.79
+        },
+        "1month": {
+          "change_percent": -2.31,
+          "current_price": 160.42
+        },
+        "1week": {
+          "change_percent": -2.46,
+          "current_price": 160.17
+        }
+      }
+    },
+    {
+      "symbol": "0939.HK",
+      "name": "建设银行",
+      "sector": "Unknown",
+      "current_price": 245.12,
+      "periods": {
+        "1year": {
+          "change_percent": 3.16,
+          "current_price": 245.12
+        },
+        "3month": {
+          "change_percent": 1.84,
+          "current_price": 242.0
+        },
+        "1month": {
+          "change_percent": 0.53,
+          "current_price": 238.87
+        },
+        "1week": {
+          "change_percent": -0.42,
+          "current_price": 236.62
+        }
+      }
+    },
+    {
+      "symbol": "6618.HK",
+      "name": "6618.HK",
+      "sector": "Unknown",
+      "current_price": 245.12,
+      "periods": {
+        "1year": {
+          "change_percent": 3.16,
+          "current_price": 245.12
+        },
+        "3month": {
+          "change_percent": 1.84,
+          "current_price": 242.0
+        },
+        "1month": {
+          "change_percent": 0.53,
+          "current_price": 238.87
+        },
+        "1week": {
+          "change_percent": -0.42,
+          "current_price": 236.62
+        }
+      }
+    },
+    {
+      "symbol": "1177.HK",
+      "name": "1177.HK",
+      "sector": "Unknown",
+      "current_price": 260.33,
+      "periods": {
+        "1year": {
+          "change_percent": 7.37,
+          "current_price": 260.33
+        },
+        "3month": {
+          "change_percent": 4.91,
+          "current_price": 254.36
+        },
+        "1month": {
+          "change_percent": 2.44,
+          "current_price": 248.38
+        },
+        "1week": {
+          "change_percent": 0.96,
+          "current_price": 244.78
+        }
+      }
+    },
+    {
+      "symbol": "1093.HK",
+      "name": "1093.HK",
+      "sector": "Unknown",
+      "current_price": 318.13,
+      "periods": {
+        "1year": {
+          "change_percent": 31.17,
+          "current_price": 318.13
+        },
+        "3month": {
+          "change_percent": 22.21,
+          "current_price": 296.42
+        },
+        "1month": {
+          "change_percent": 13.26,
+          "current_price": 274.7
+        },
+        "1week": {
+          "change_percent": 8.75,
+          "current_price": 263.75
+        }
+      }
+    },
+    {
+      "symbol": "1800.HK",
+      "name": "中国交建",
+      "sector": "Unknown",
+      "current_price": 215.28,
+      "periods": {
+        "1year": {
+          "change_percent": 33.85,
+          "current_price": 215.28
+        },
+        "3month": {
+          "change_percent": 24.16,
+          "current_price": 199.71
+        },
+        "1month": {
+          "change_percent": 14.48,
+          "current_price": 184.13
+        },
+        "1week": {
+          "change_percent": 9.62,
+          "current_price": 176.32
+        }
+      }
+    },
+    {
+      "symbol": "9608.HK",
+      "name": "9608.HK",
+      "sector": "Unknown",
+      "current_price": 307.52,
+      "periods": {
+        "1year": {
+          "change_percent": 23.91,
+          "current_price": 307.52
+        },
+        "3month": {
+          "change_percent": 16.93,
+          "current_price": 290.21
+        },
+        "1month": {
+          "change_percent": 9.96,
+          "current_price": 272.9
+        },
+        "1week": {
+          "change_percent": 6.37,
+          "current_price": 264.0
+        }
+      }
+    },
+    {
+      "symbol": "0883.HK",
+      "name": "0883.HK",
+      "sector": "Unknown",
+      "current_price": 197.29,
+      "periods": {
+        "1year": {
+          "change_percent": -15.19,
+          "current_price": 197.29
+        },
+        "3month": {
+          "change_percent": -11.5,
+          "current_price": 205.87
+        },
+        "1month": {
+          "change_percent": -7.81,
+          "current_price": 214.45
+        },
+        "1week": {
+          "change_percent": -6.43,
+          "current_price": 217.68
+        }
+      }
+    },
+    {
+      "symbol": "3690.HK",
+      "name": "美团",
+      "sector": "Unknown",
+      "current_price": 191.1,
+      "periods": {
+        "1year": {
+          "change_percent": -6.27,
+          "current_price": 191.1
+        },
+        "3month": {
+          "change_percent": -5.01,
+          "current_price": 193.66
+        },
+        "1month": {
+          "change_percent": -3.76,
+          "current_price": 196.22
+        },
+        "1week": {
+          "change_percent": -3.51,
+          "current_price": 196.73
+        }
+      }
+    },
+    {
+      "symbol": "0659.HK",
+      "name": "中国电信",
+      "sector": "Unknown",
+      "current_price": 399.87,
+      "periods": {
+        "1year": {
+          "change_percent": -17.61,
+          "current_price": 399.87
+        },
+        "3month": {
+          "change_percent": -13.26,
+          "current_price": 420.97
+        },
+        "1month": {
+          "change_percent": -8.91,
+          "current_price": 442.07
+        },
+        "1week": {
+          "change_percent": -7.22,
+          "current_price": 450.3
+        }
+      }
+    },
+    {
+      "symbol": "2020.HK",
+      "name": "海底捞",
+      "sector": "Unknown",
+      "current_price": 393.57,
+      "periods": {
+        "1year": {
+          "change_percent": 16.79,
+          "current_price": 393.57
+        },
+        "3month": {
+          "change_percent": 11.76,
+          "current_price": 376.61
+        },
+        "1month": {
+          "change_percent": 6.72,
+          "current_price": 359.64
+        },
+        "1week": {
+          "change_percent": 4.04,
+          "current_price": 350.61
+        }
+      }
+    },
+    {
+      "symbol": "2259.HK",
+      "name": "2259.HK",
+      "sector": "Unknown",
+      "current_price": 191.1,
+      "periods": {
+        "1year": {
+          "change_percent": -6.27,
+          "current_price": 191.1
+        },
+        "3month": {
+          "change_percent": -5.01,
+          "current_price": 193.66
+        },
+        "1month": {
+          "change_percent": -3.76,
+          "current_price": 196.22
+        },
+        "1week": {
+          "change_percent": -3.51,
+          "current_price": 196.73
+        }
+      }
+    },
+    {
+      "symbol": "0175.HK",
+      "name": "0175.HK",
+      "sector": "Unknown",
+      "current_price": 318.13,
+      "periods": {
+        "1year": {
+          "change_percent": 31.17,
+          "current_price": 318.13
+        },
+        "3month": {
+          "change_percent": 22.21,
+          "current_price": 296.42
+        },
+        "1month": {
+          "change_percent": 13.26,
+          "current_price": 274.7
+        },
+        "1week": {
+          "change_percent": 8.75,
+          "current_price": 263.75
+        }
+      }
+    },
+    {
+      "symbol": "0762.HK",
+      "name": "中国联通",
+      "sector": "Unknown",
+      "current_price": 159.16,
+      "periods": {
+        "1year": {
+          "change_percent": -3.08,
+          "current_price": 159.16
+        },
+        "3month": {
+          "change_percent": -2.69,
+          "current_price": 159.79
+        },
+        "1month": {
+          "change_percent": -2.31,
+          "current_price": 160.42
+        },
+        "1week": {
+          "change_percent": -2.46,
+          "current_price": 160.17
+        }
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "name": "工商银行",
+      "sector": "Unknown",
+      "current_price": 245.12,
+      "periods": {
+        "1year": {
+          "change_percent": 3.16,
+          "current_price": 245.12
+        },
+        "3month": {
+          "change_percent": 1.84,
+          "current_price": 242.0
+        },
+        "1month": {
+          "change_percent": 0.53,
+          "current_price": 238.87
+        },
+        "1week": {
+          "change_percent": -0.42,
+          "current_price": 236.62
+        }
+      }
+    },
+    {
+      "symbol": "0831.HK",
+      "name": "0831.HK",
+      "sector": "Unknown",
+      "current_price": 197.19,
+      "periods": {
+        "1year": {
+          "change_percent": -13.36,
+          "current_price": 197.19
+        },
+        "3month": {
+          "change_percent": -10.17,
+          "current_price": 204.45
+        },
+        "1month": {
+          "change_percent": -6.98,
+          "current_price": 211.71
+        },
+        "1week": {
+          "change_percent": -5.83,
+          "current_price": 214.34
+        }
+      }
+    },
+    {
+      "symbol": "1919.HK",
+      "name": "1919.HK",
+      "sector": "Unknown",
+      "current_price": 399.87,
+      "periods": {
+        "1year": {
+          "change_percent": -17.61,
+          "current_price": 399.87
+        },
+        "3month": {
+          "change_percent": -13.26,
+          "current_price": 420.97
+        },
+        "1month": {
+          "change_percent": -8.91,
+          "current_price": 442.07
+        },
+        "1week": {
+          "change_percent": -7.22,
+          "current_price": 450.3
+        }
+      }
+    },
+    {
+      "symbol": "2318.HK",
+      "name": "2318.HK",
+      "sector": "Unknown",
+      "current_price": 303.31,
+      "periods": {
+        "1year": {
+          "change_percent": -18.06,
+          "current_price": 303.31
+        },
+        "3month": {
+          "change_percent": -13.59,
+          "current_price": 319.86
+        },
+        "1month": {
+          "change_percent": -9.12,
+          "current_price": 336.42
+        },
+        "1week": {
+          "change_percent": -7.37,
+          "current_price": 342.91
+        }
+      }
+    },
+    {
+      "symbol": "0018.HK",
+      "name": "联合地产",
+      "sector": "Unknown",
+      "current_price": 215.28,
+      "periods": {
+        "1year": {
+          "change_percent": 33.85,
+          "current_price": 215.28
+        },
+        "3month": {
+          "change_percent": 24.16,
+          "current_price": 199.71
+        },
+        "1month": {
+          "change_percent": 14.48,
+          "current_price": 184.13
+        },
+        "1week": {
+          "change_percent": 9.62,
+          "current_price": 176.32
+        }
+      }
+    },
+    {
+      "symbol": "0788.HK",
+      "name": "0788.HK",
+      "sector": "Unknown",
+      "current_price": 307.52,
+      "periods": {
+        "1year": {
+          "change_percent": 23.91,
+          "current_price": 307.52
+        },
+        "3month": {
+          "change_percent": 16.93,
+          "current_price": 290.21
+        },
+        "1month": {
+          "change_percent": 9.96,
+          "current_price": 272.9
+        },
+        "1week": {
+          "change_percent": 6.37,
+          "current_price": 264.0
+        }
+      }
+    }
+  ]
+}

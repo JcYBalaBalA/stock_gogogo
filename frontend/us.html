@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美股板块走势分析</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- 顶部导航 -->
+        <header class="header">
+            <div class="market-tabs">
+                <a href="/hk.html" class="market-tab">港股</a>
+                <a href="/us.html" class="market-tab active">美股</a>
+            </div>
+            <div class="header-actions">
+                <span class="last-updated" id="lastUpdated"></span>
+                <button class="btn-refresh" onclick="refreshData()">刷新数据</button>
+            </div>
+        </header>
+
+        <!-- 时间选择器 -->
+        <div class="time-selector">
+            <button class="time-btn active" data-period="1year" onclick="changePeriod('1year')">1年</button>
+            <button class="time-btn" data-period="3month" onclick="changePeriod('3month')">3月</button>
+            <button class="time-btn" data-period="1month" onclick="changePeriod('1month')">1月</button>
+            <button class="time-btn" data-period="1week" onclick="changePeriod('1week')">1周</button>
+        </div>
+
+        <!-- 图表区域 -->
+        <div class="charts-container">
+            <!-- 折线图 -->
+            <div class="chart-card">
+                <h3 class="chart-title">板块涨跌走势</h3>
+                <div class="chart-wrapper">
+                    <canvas id="lineChart"></canvas>
+                </div>
+            </div>
+
+            <!-- 热力图 -->
+            <div class="chart-card">
+                <h3 class="chart-title">板块涨跌幅热力图</h3>
+                <div class="chart-wrapper">
+                    <div class="heatmap-container" id="heatmap"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 分析结果 -->
+        <div class="analysis-section">
+            <h2 class="section-title">投资分析 - <span id="periodLabel">1年</span></h2>
+
+            <div class="analysis-grid">
+                <!-- 最值得投资的板块 -->
+                <div class="analysis-card">
+                    <h3>最值得投资的板块 TOP 5</h3>
+                    <ul class="top-list" id="topSectors">
+                        <li class="loading"><div class="spinner"></div></li>
+                    </ul>
+                </div>
+
+                <!-- 最值得投资的股票 -->
+                <div class="analysis-card">
+                    <h3>最值得投资的股票 TOP 5</h3>
+                    <ul class="top-list" id="topStocks">
+                        <li class="loading"><div class="spinner"></div></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/chart.js"></script>
+    <script src="/static/js/app.js"></script>
+    <script>
+        // 初始化页面
+        const app = new StockApp('US');
+        app.init();
+    </script>
+</body>
+</html>

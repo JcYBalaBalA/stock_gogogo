@@ -1,0 +1,238 @@
+{
+  "market": "HK",
+  "updated_at": "2026-03-06T00:15:23.176287",
+  "data": [
+    {
+      "market": "HK",
+      "sector_name": "科技",
+      "stocks": [
+        "0700.HK",
+        "9988.HK",
+        "3690.HK",
+        "1810.HK",
+        "2318.HK"
+      ],
+      "periods": {
+        "1year": {
+          "change_percent": 0.85,
+          "stock_count": 5
+        },
+        "3month": {
+          "change_percent": 0.16,
+          "stock_count": 5
+        },
+        "1month": {
+          "change_percent": -0.52,
+          "stock_count": 5
+        },
+        "1week": {
+          "change_percent": -1.18,
+          "stock_count": 5
+        }
+      }
+    },
+    {
+      "market": "HK",
+      "sector_name": "金融",
+      "stocks": [
+        "0939.HK",
+        "1398.HK",
+        "2628.HK",
+        "2388.HK",
+        "0001.HK"
+      ],
+      "periods": {
+        "1year": {
+          "change_percent": 3.48,
+          "stock_count": 5
+        },
+        "3month": {
+          "change_percent": 2.08,
+          "stock_count": 5
+        },
+        "1month": {
+          "change_percent": 0.68,
+          "stock_count": 5
+        },
+        "1week": {
+          "change_percent": -0.31,
+          "stock_count": 5
+        }
+      }
+    },
+    {
+      "market": "HK",
+      "sector_name": "地产",
+      "stocks": [
+        "0018.HK",
+        "1109.HK",
+        "1177.HK",
+        "0813.HK",
+        "9608.HK"
+      ],
+      "periods": {
+        "1year": {
+          "change_percent": 6.91,
+          "stock_count": 5
+        },
+        "3month": {
+          "change_percent": 4.57,
+          "stock_count": 5
+        },
+        "1month": {
+          "change_percent": 2.23,
+          "stock_count": 5
+        },
+        "1week": {
+          "change_percent": 0.81,
+          "stock_count": 5
+        }
+      }
+    },
+    {
+      "market": "HK",
+      "sector_name": "消费",
+      "stocks": [
+        "2269.HK",
+        "2020.HK",
+        "1919.HK",
+        "1515.HK",
+        "0831.HK"
+      ],
+      "periods": {
+        "1year": {
+          "change_percent": -8.55,
+          "stock_count": 5
+        },
+        "3month": {
+          "change_percent": -6.67,
+          "stock_count": 5
+        },
+        "1month": {
+          "change_percent": -4.79,
+          "stock_count": 5
+        },
+        "1week": {
+          "change_percent": -4.25,
+          "stock_count": 5
+        }
+      }
+    },
+    {
+      "market": "HK",
+      "sector_name": "医药",
+      "stocks": [
+        "2266.HK",
+        "1177.HK",
+        "1548.HK",
+        "2259.HK",
+        "6618.HK"
+      ],
+      "periods": {
+        "1year": {
+          "change_percent": 1.07,
+          "stock_count": 5
+        },
+        "3month": {
+          "change_percent": 0.33,
+          "stock_count": 5
+        },
+        "1month": {
+          "change_percent": -0.42,
+          "stock_count": 5
+        },
+        "1week": {
+          "change_percent": -1.1,
+          "stock_count": 5
+        }
+      }
+    },
+    {
+      "market": "HK",
+      "sector_name": "能源",
+      "stocks": [
+        "0883.HK",
+        "0857.HK",
+        "1171.HK",
+        "1088.HK",
+        "0968.HK"
+      ],
+      "periods": {
+        "1year": {
+          "change_percent": 3.34,
+          "stock_count": 5
+        },
+        "3month": {
+          "change_percent": 1.98,
+          "stock_count": 5
+        },
+        "1month": {
+          "change_percent": 0.61,
+          "stock_count": 5
+        },
+        "1week": {
+          "change_percent": -0.36,
+          "stock_count": 5
+        }
+      }
+    },
+    {
+      "market": "HK",
+      "sector_name": "通信",
+      "stocks": [
+        "0762.HK",
+        "0552.HK",
+        "1038.HK",
+        "0788.HK",
+        "1821.HK"
+      ],
+      "periods": {
+        "1year": {
+          "change_percent": -3.85,
+          "stock_count": 5
+        },
+        "3month": {
+          "change_percent": -3.25,
+          "stock_count": 5
+        },
+        "1month": {
+          "change_percent": -2.66,
+          "stock_count": 5
+        },
+        "1week": {
+          "change_percent": -2.72,
+          "stock_count": 5
+        }
+      }
+    },
+    {
+      "market": "HK",
+      "sector_name": "工业",
+      "stocks": [
+        "0659.HK",
+        "1800.HK",
+        "0175.HK",
+        "2319.HK",
+        "1093.HK"
+      ],
+      "periods": {
+        "1year": {
+          "change_percent": 15.1,
+          "stock_count": 5
+        },
+        "3month": {
+          "change_percent": 10.53,
+          "stock_count": 5
+        },
+        "1month": {
+          "change_percent": 5.96,
+          "stock_count": 5
+        },
+        "1week": {
+          "change_percent": 3.49,
+          "stock_count": 5
+        }
+      }
+    }
+  ]
+}

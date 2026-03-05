@@ -1,0 +1,1542 @@
+{
+  "market": "US",
+  "updated_at": "2026-03-06T00:17:06.131235",
+  "data": [
+    {
+      "symbol": "UPS",
+      "name": "UPS",
+      "sector": "Unknown",
+      "current_price": 473.69,
+      "periods": {
+        "1year": {
+          "change_percent": 26.02,
+          "current_price": 473.69
+        },
+        "3month": {
+          "change_percent": 18.47,
+          "current_price": 445.31
+        },
+        "1month": {
+          "change_percent": 10.92,
+          "current_price": 416.92
+        },
+        "1week": {
+          "change_percent": 7.06,
+          "current_price": 402.42
+        }
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "name": "亚马逊",
+      "sector": "Unknown",
+      "current_price": 148.97,
+      "periods": {
+        "1year": {
+          "change_percent": 10.31,
+          "current_price": 148.97
+        },
+        "3month": {
+          "change_percent": 7.04,
+          "current_price": 144.56
+        },
+        "1month": {
+          "change_percent": 3.78,
+          "current_price": 140.14
+        },
+        "1week": {
+          "change_percent": 1.92,
+          "current_price": 137.64
+        }
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "name": "微软",
+      "sector": "Unknown",
+      "current_price": 90.95,
+      "periods": {
+        "1year": {
+          "change_percent": -9.2,
+          "current_price": 90.95
+        },
+        "3month": {
+          "change_percent": -7.14,
+          "current_price": 93.01
+        },
+        "1month": {
+          "change_percent": -5.09,
+          "current_price": 95.06
+        },
+        "1week": {
+          "change_percent": -4.46,
+          "current_price": 95.69
+        }
+      }
+    },
+    {
+      "symbol": "PSX",
+      "name": "PSX",
+      "sector": "Unknown",
+      "current_price": 232.01,
+      "periods": {
+        "1year": {
+          "change_percent": 4.46,
+          "current_price": 232.01
+        },
+        "3month": {
+          "change_percent": 2.79,
+          "current_price": 228.3
+        },
+        "1month": {
+          "change_percent": 1.12,
+          "current_price": 224.59
+        },
+        "1week": {
+          "change_percent": 0.01,
+          "current_price": 222.11
+        }
+      }
+    },
+    {
+      "symbol": "COST",
+      "name": "COST",
+      "sector": "Unknown",
+      "current_price": 539.94,
+      "periods": {
+        "1year": {
+          "change_percent": 11.05,
+          "current_price": 539.94
+        },
+        "3month": {
+          "change_percent": 7.58,
+          "current_price": 523.07
+        },
+        "1month": {
+          "change_percent": 4.12,
+          "current_price": 506.21
+        },
+        "1week": {
+          "change_percent": 2.16,
+          "current_price": 496.72
+        }
+      }
+    },
+    {
+      "symbol": "EOG",
+      "name": "EOG",
+      "sector": "Unknown",
+      "current_price": 240.49,
+      "periods": {
+        "1year": {
+          "change_percent": 18.4,
+          "current_price": 240.49
+        },
+        "3month": {
+          "change_percent": 12.93,
+          "current_price": 229.37
+        },
+        "1month": {
+          "change_percent": 7.46,
+          "current_price": 218.25
+        },
+        "1week": {
+          "change_percent": 4.57,
+          "current_price": 212.39
+        }
+      }
+    },
+    {
+      "symbol": "CMCSA",
+      "name": "CMCSA",
+      "sector": "Unknown",
+      "current_price": 235.99,
+      "periods": {
+        "1year": {
+          "change_percent": -14.88,
+          "current_price": 235.99
+        },
+        "3month": {
+          "change_percent": -11.28,
+          "current_price": 245.98
+        },
+        "1month": {
+          "change_percent": -7.67,
+          "current_price": 255.97
+        },
+        "1week": {
+          "change_percent": -6.33,
+          "current_price": 259.71
+        }
+      }
+    },
+    {
+      "symbol": "V",
+      "name": "V",
+      "sector": "Unknown",
+      "current_price": 79.02,
+      "periods": {
+        "1year": {
+          "change_percent": 23.53,
+          "current_price": 79.02
+        },
+        "3month": {
+          "change_percent": 16.66,
+          "current_price": 74.62
+        },
+        "1month": {
+          "change_percent": 9.79,
+          "current_price": 70.23
+        },
+        "1week": {
+          "change_percent": 6.25,
+          "current_price": 67.96
+        }
+      }
+    },
+    {
+      "symbol": "EQIX",
+      "name": "EQIX",
+      "sector": "Unknown",
+      "current_price": 207.37,
+      "periods": {
+        "1year": {
+          "change_percent": 25.12,
+          "current_price": 207.37
+        },
+        "3month": {
+          "change_percent": 17.82,
+          "current_price": 195.26
+        },
+        "1month": {
+          "change_percent": 10.51,
+          "current_price": 183.15
+        },
+        "1week": {
+          "change_percent": 6.77,
+          "current_price": 176.95
+        }
+      }
+    },
+    {
+      "symbol": "CVX",
+      "name": "雪佛龙",
+      "sector": "Unknown",
+      "current_price": 458.38,
+      "periods": {
+        "1year": {
+          "change_percent": 17.85,
+          "current_price": 458.38
+        },
+        "3month": {
+          "change_percent": 12.53,
+          "current_price": 437.68
+        },
+        "1month": {
+          "change_percent": 7.2,
+          "current_price": 416.97
+        },
+        "1week": {
+          "change_percent": 4.39,
+          "current_price": 406.02
+        }
+      }
+    },
+    {
+      "symbol": "MA",
+      "name": "MA",
+      "sector": "Unknown",
+      "current_price": 398.97,
+      "periods": {
+        "1year": {
+          "change_percent": 12.04,
+          "current_price": 398.97
+        },
+        "3month": {
+          "change_percent": 8.3,
+          "current_price": 385.65
+        },
+        "1month": {
+          "change_percent": 4.56,
+          "current_price": 372.34
+        },
+        "1week": {
+          "change_percent": 2.49,
+          "current_price": 364.94
+        }
+      }
+    },
+    {
+      "symbol": "VLO",
+      "name": "VLO",
+      "sector": "Unknown",
+      "current_price": 458.38,
+      "periods": {
+        "1year": {
+          "change_percent": 17.85,
+          "current_price": 458.38
+        },
+        "3month": {
+          "change_percent": 12.53,
+          "current_price": 437.68
+        },
+        "1month": {
+          "change_percent": 7.2,
+          "current_price": 416.97
+        },
+        "1week": {
+          "change_percent": 4.39,
+          "current_price": 406.02
+        }
+      }
+    },
+    {
+      "symbol": "SPG",
+      "name": "SPG",
+      "sector": "Unknown",
+      "current_price": 434.25,
+      "periods": {
+        "1year": {
+          "change_percent": -1.2,
+          "current_price": 434.25
+        },
+        "3month": {
+          "change_percent": -1.33,
+          "current_price": 433.69
+        },
+        "1month": {
+          "change_percent": -1.45,
+          "current_price": 433.13
+        },
+        "1week": {
+          "change_percent": -1.85,
+          "current_price": 431.4
+        }
+      }
+    },
+    {
+      "symbol": "DE",
+      "name": "DE",
+      "sector": "Unknown",
+      "current_price": 196.97,
+      "periods": {
+        "1year": {
+          "change_percent": -16.02,
+          "current_price": 196.97
+        },
+        "3month": {
+          "change_percent": -12.11,
+          "current_price": 206.15
+        },
+        "1month": {
+          "change_percent": -8.19,
+          "current_price": 215.33
+        },
+        "1week": {
+          "change_percent": -6.7,
+          "current_price": 218.83
+        }
+      }
+    },
+    {
+      "symbol": "C",
+      "name": "C",
+      "sector": "Unknown",
+      "current_price": 332.0,
+      "periods": {
+        "1year": {
+          "change_percent": -15.89,
+          "current_price": 332.0
+        },
+        "3month": {
+          "change_percent": -12.01,
+          "current_price": 347.3
+        },
+        "1month": {
+          "change_percent": -8.13,
+          "current_price": 362.61
+        },
+        "1week": {
+          "change_percent": -6.65,
+          "current_price": 368.44
+        }
+      }
+    },
+    {
+      "symbol": "PLD",
+      "name": "PLD",
+      "sector": "Unknown",
+      "current_price": 113.17,
+      "periods": {
+        "1year": {
+          "change_percent": -16.49,
+          "current_price": 113.17
+        },
+        "3month": {
+          "change_percent": -12.45,
+          "current_price": 118.64
+        },
+        "1month": {
+          "change_percent": -8.41,
+          "current_price": 124.12
+        },
+        "1week": {
+          "change_percent": -6.85,
+          "current_price": 126.23
+        }
+      }
+    },
+    {
+      "symbol": "WELL",
+      "name": "WELL",
+      "sector": "Unknown",
+      "current_price": 438.04,
+      "periods": {
+        "1year": {
+          "change_percent": -9.69,
+          "current_price": 438.04
+        },
+        "3month": {
+          "change_percent": -7.5,
+          "current_price": 448.66
+        },
+        "1month": {
+          "change_percent": -5.32,
+          "current_price": 459.28
+        },
+        "1week": {
+          "change_percent": -4.63,
+          "current_price": 462.62
+        }
+      }
+    },
+    {
+      "symbol": "META",
+      "name": "Meta",
+      "sector": "Unknown",
+      "current_price": 225.49,
+      "periods": {
+        "1year": {
+          "change_percent": 27.41,
+          "current_price": 225.49
+        },
+        "3month": {
+          "change_percent": 19.48,
+          "current_price": 211.46
+        },
+        "1month": {
+          "change_percent": 11.55,
+          "current_price": 197.42
+        },
+        "1week": {
+          "change_percent": 7.52,
+          "current_price": 190.28
+        }
+      }
+    },
+    {
+      "symbol": "JPM",
+      "name": "摩根大通",
+      "sector": "Unknown",
+      "current_price": 613.33,
+      "periods": {
+        "1year": {
+          "change_percent": 27.0,
+          "current_price": 613.33
+        },
+        "3month": {
+          "change_percent": 19.18,
+          "current_price": 575.57
+        },
+        "1month": {
+          "change_percent": 11.36,
+          "current_price": 537.82
+        },
+        "1week": {
+          "change_percent": 7.38,
+          "current_price": 518.59
+        }
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "name": "特斯拉",
+      "sector": "Unknown",
+      "current_price": 438.04,
+      "periods": {
+        "1year": {
+          "change_percent": -9.69,
+          "current_price": 438.04
+        },
+        "3month": {
+          "change_percent": -7.5,
+          "current_price": 448.66
+        },
+        "1month": {
+          "change_percent": -5.32,
+          "current_price": 459.28
+        },
+        "1week": {
+          "change_percent": -4.63,
+          "current_price": 462.62
+        }
+      }
+    },
+    {
+      "symbol": "CHTR",
+      "name": "CHTR",
+      "sector": "Unknown",
+      "current_price": 274.59,
+      "periods": {
+        "1year": {
+          "change_percent": -9.96,
+          "current_price": 274.59
+        },
+        "3month": {
+          "change_percent": -7.7,
+          "current_price": 281.49
+        },
+        "1month": {
+          "change_percent": -5.44,
+          "current_price": 288.38
+        },
+        "1week": {
+          "change_percent": -4.71,
+          "current_price": 290.58
+        }
+      }
+    },
+    {
+      "symbol": "SLB",
+      "name": "SLB",
+      "sector": "Unknown",
+      "current_price": 186.96,
+      "periods": {
+        "1year": {
+          "change_percent": 18.5,
+          "current_price": 186.96
+        },
+        "3month": {
+          "change_percent": 13.0,
+          "current_price": 178.28
+        },
+        "1month": {
+          "change_percent": 7.5,
+          "current_price": 169.6
+        },
+        "1week": {
+          "change_percent": 4.6,
+          "current_price": 165.03
+        }
+      }
+    },
+    {
+      "symbol": "JNJ",
+      "name": "强生",
+      "sector": "Unknown",
+      "current_price": 464.36,
+      "periods": {
+        "1year": {
+          "change_percent": 6.62,
+          "current_price": 464.36
+        },
+        "3month": {
+          "change_percent": 4.36,
+          "current_price": 454.52
+        },
+        "1month": {
+          "change_percent": 2.1,
+          "current_price": 444.67
+        },
+        "1week": {
+          "change_percent": 0.71,
+          "current_price": 438.62
+        }
+      }
+    },
+    {
+      "symbol": "DIS",
+      "name": "DIS",
+      "sector": "Unknown",
+      "current_price": 113.17,
+      "periods": {
+        "1year": {
+          "change_percent": -16.49,
+          "current_price": 113.17
+        },
+        "3month": {
+          "change_percent": -12.45,
+          "current_price": 118.64
+        },
+        "1month": {
+          "change_percent": -8.41,
+          "current_price": 124.12
+        },
+        "1week": {
+          "change_percent": -6.85,
+          "current_price": 126.23
+        }
+      }
+    },
+    {
+      "symbol": "MPC",
+      "name": "MPC",
+      "sector": "Unknown",
+      "current_price": 113.17,
+      "periods": {
+        "1year": {
+          "change_percent": -16.49,
+          "current_price": 113.17
+        },
+        "3month": {
+          "change_percent": -12.45,
+          "current_price": 118.64
+        },
+        "1month": {
+          "change_percent": -8.41,
+          "current_price": 124.12
+        },
+        "1week": {
+          "change_percent": -6.85,
+          "current_price": 126.23
+        }
+      }
+    },
+    {
+      "symbol": "NFLX",
+      "name": "NFLX",
+      "sector": "Unknown",
+      "current_price": 399.97,
+      "periods": {
+        "1year": {
+          "change_percent": 15.77,
+          "current_price": 399.97
+        },
+        "3month": {
+          "change_percent": 11.02,
+          "current_price": 383.54
+        },
+        "1month": {
+          "change_percent": 6.26,
+          "current_price": 367.11
+        },
+        "1week": {
+          "change_percent": 3.71,
+          "current_price": 358.29
+        }
+      }
+    },
+    {
+      "symbol": "AXP",
+      "name": "AXP",
+      "sector": "Unknown",
+      "current_price": 391.09,
+      "periods": {
+        "1year": {
+          "change_percent": 17.54,
+          "current_price": 391.09
+        },
+        "3month": {
+          "change_percent": 12.3,
+          "current_price": 373.67
+        },
+        "1month": {
+          "change_percent": 7.06,
+          "current_price": 356.24
+        },
+        "1week": {
+          "change_percent": 4.28,
+          "current_price": 347.0
+        }
+      }
+    },
+    {
+      "symbol": "O",
+      "name": "O",
+      "sector": "Unknown",
+      "current_price": 182.39,
+      "periods": {
+        "1year": {
+          "change_percent": -12.01,
+          "current_price": 182.39
+        },
+        "3month": {
+          "change_percent": -9.19,
+          "current_price": 188.24
+        },
+        "1month": {
+          "change_percent": -6.37,
+          "current_price": 194.08
+        },
+        "1week": {
+          "change_percent": -5.38,
+          "current_price": 196.12
+        }
+      }
+    },
+    {
+      "symbol": "AMT",
+      "name": "AMT",
+      "sector": "Unknown",
+      "current_price": 464.36,
+      "periods": {
+        "1year": {
+          "change_percent": 6.62,
+          "current_price": 464.36
+        },
+        "3month": {
+          "change_percent": 4.36,
+          "current_price": 454.52
+        },
+        "1month": {
+          "change_percent": 2.1,
+          "current_price": 444.67
+        },
+        "1week": {
+          "change_percent": 0.71,
+          "current_price": 438.62
+        }
+      }
+    },
+    {
+      "symbol": "MRK",
+      "name": "MRK",
+      "sector": "Unknown",
+      "current_price": 434.25,
+      "periods": {
+        "1year": {
+          "change_percent": -1.2,
+          "current_price": 434.25
+        },
+        "3month": {
+          "change_percent": -1.33,
+          "current_price": 433.69
+        },
+        "1month": {
+          "change_percent": -1.45,
+          "current_price": 433.13
+        },
+        "1week": {
+          "change_percent": -1.85,
+          "current_price": 431.4
+        }
+      }
+    },
+    {
+      "symbol": "WFC",
+      "name": "富国银行",
+      "sector": "Unknown",
+      "current_price": 113.17,
+      "periods": {
+        "1year": {
+          "change_percent": -16.49,
+          "current_price": 113.17
+        },
+        "3month": {
+          "change_percent": -12.45,
+          "current_price": 118.64
+        },
+        "1month": {
+          "change_percent": -8.41,
+          "current_price": 124.12
+        },
+        "1week": {
+          "change_percent": -6.85,
+          "current_price": 126.23
+        }
+      }
+    },
+    {
+      "symbol": "T",
+      "name": "T",
+      "sector": "Unknown",
+      "current_price": 554.67,
+      "periods": {
+        "1year": {
+          "change_percent": 20.23,
+          "current_price": 554.67
+        },
+        "3month": {
+          "change_percent": 14.26,
+          "current_price": 527.12
+        },
+        "1month": {
+          "change_percent": 8.29,
+          "current_price": 499.56
+        },
+        "1week": {
+          "change_percent": 5.17,
+          "current_price": 485.17
+        }
+      }
+    },
+    {
+      "symbol": "LLY",
+      "name": "LLY",
+      "sector": "Unknown",
+      "current_price": 458.38,
+      "periods": {
+        "1year": {
+          "change_percent": 17.85,
+          "current_price": 458.38
+        },
+        "3month": {
+          "change_percent": 12.53,
+          "current_price": 437.68
+        },
+        "1month": {
+          "change_percent": 7.2,
+          "current_price": 416.97
+        },
+        "1week": {
+          "change_percent": 4.39,
+          "current_price": 406.02
+        }
+      }
+    },
+    {
+      "symbol": "HD",
+      "name": "家得宝",
+      "sector": "Unknown",
+      "current_price": 113.57,
+      "periods": {
+        "1year": {
+          "change_percent": 22.44,
+          "current_price": 113.57
+        },
+        "3month": {
+          "change_percent": 15.86,
+          "current_price": 107.47
+        },
+        "1month": {
+          "change_percent": 9.29,
+          "current_price": 101.37
+        },
+        "1week": {
+          "change_percent": 5.89,
+          "current_price": 98.22
+        }
+      }
+    },
+    {
+      "symbol": "CAT",
+      "name": "卡特彼勒",
+      "sector": "Unknown",
+      "current_price": 431.17,
+      "periods": {
+        "1year": {
+          "change_percent": 27.23,
+          "current_price": 431.17
+        },
+        "3month": {
+          "change_percent": 19.35,
+          "current_price": 404.46
+        },
+        "1month": {
+          "change_percent": 11.47,
+          "current_price": 377.75
+        },
+        "1week": {
+          "change_percent": 7.46,
+          "current_price": 364.16
+        }
+      }
+    },
+    {
+      "symbol": "DLR",
+      "name": "DLR",
+      "sector": "Unknown",
+      "current_price": 464.36,
+      "periods": {
+        "1year": {
+          "change_percent": 6.62,
+          "current_price": 464.36
+        },
+        "3month": {
+          "change_percent": 4.36,
+          "current_price": 454.52
+        },
+        "1month": {
+          "change_percent": 2.1,
+          "current_price": 444.67
+        },
+        "1week": {
+          "change_percent": 0.71,
+          "current_price": 438.62
+        }
+      }
+    },
+    {
+      "symbol": "MS",
+      "name": "MS",
+      "sector": "Unknown",
+      "current_price": 177.32,
+      "periods": {
+        "1year": {
+          "change_percent": -13.26,
+          "current_price": 177.32
+        },
+        "3month": {
+          "change_percent": -10.1,
+          "current_price": 183.79
+        },
+        "1month": {
+          "change_percent": -6.94,
+          "current_price": 190.25
+        },
+        "1week": {
+          "change_percent": -5.79,
+          "current_price": 192.59
+        }
+      }
+    },
+    {
+      "symbol": "WMT",
+      "name": "沃尔玛",
+      "sector": "Unknown",
+      "current_price": 473.69,
+      "periods": {
+        "1year": {
+          "change_percent": 26.02,
+          "current_price": 473.69
+        },
+        "3month": {
+          "change_percent": 18.47,
+          "current_price": 445.31
+        },
+        "1month": {
+          "change_percent": 10.92,
+          "current_price": 416.92
+        },
+        "1week": {
+          "change_percent": 7.06,
+          "current_price": 402.42
+        }
+      }
+    },
+    {
+      "symbol": "ORCL",
+      "name": "甲骨文",
+      "sector": "Unknown",
+      "current_price": 211.51,
+      "periods": {
+        "1year": {
+          "change_percent": -12.64,
+          "current_price": 211.51
+        },
+        "3month": {
+          "change_percent": -9.64,
+          "current_price": 218.76
+        },
+        "1month": {
+          "change_percent": -6.65,
+          "current_price": 226.0
+        },
+        "1week": {
+          "change_percent": -5.59,
+          "current_price": 228.57
+        }
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "name": "英伟达",
+      "sector": "Unknown",
+      "current_price": 421.11,
+      "periods": {
+        "1year": {
+          "change_percent": 8.9,
+          "current_price": 421.11
+        },
+        "3month": {
+          "change_percent": 6.02,
+          "current_price": 409.97
+        },
+        "1month": {
+          "change_percent": 3.14,
+          "current_price": 398.83
+        },
+        "1week": {
+          "change_percent": 1.46,
+          "current_price": 392.34
+        }
+      }
+    },
+    {
+      "symbol": "BLK",
+      "name": "BLK",
+      "sector": "Unknown",
+      "current_price": 207.22,
+      "periods": {
+        "1year": {
+          "change_percent": 32.82,
+          "current_price": 207.22
+        },
+        "3month": {
+          "change_percent": 23.41,
+          "current_price": 192.55
+        },
+        "1month": {
+          "change_percent": 14.01,
+          "current_price": 177.88
+        },
+        "1week": {
+          "change_percent": 9.29,
+          "current_price": 170.51
+        }
+      }
+    },
+    {
+      "symbol": "UNH",
+      "name": "联合健康",
+      "sector": "Unknown",
+      "current_price": 279.01,
+      "periods": {
+        "1year": {
+          "change_percent": -0.92,
+          "current_price": 279.01
+        },
+        "3month": {
+          "change_percent": -1.13,
+          "current_price": 278.44
+        },
+        "1month": {
+          "change_percent": -1.33,
+          "current_price": 277.87
+        },
+        "1week": {
+          "change_percent": -1.76,
+          "current_price": 276.67
+        }
+      }
+    },
+    {
+      "symbol": "ABBV",
+      "name": "ABBV",
+      "sector": "Unknown",
+      "current_price": 133.59,
+      "periods": {
+        "1year": {
+          "change_percent": 19.87,
+          "current_price": 133.59
+        },
+        "3month": {
+          "change_percent": 14.0,
+          "current_price": 127.05
+        },
+        "1month": {
+          "change_percent": 8.12,
+          "current_price": 120.5
+        },
+        "1week": {
+          "change_percent": 5.05,
+          "current_price": 117.08
+        }
+      }
+    },
+    {
+      "symbol": "GS",
+      "name": "高盛",
+      "sector": "Unknown",
+      "current_price": 423.93,
+      "periods": {
+        "1year": {
+          "change_percent": -8.83,
+          "current_price": 423.93
+        },
+        "3month": {
+          "change_percent": -6.87,
+          "current_price": 433.01
+        },
+        "1month": {
+          "change_percent": -4.92,
+          "current_price": 442.09
+        },
+        "1week": {
+          "change_percent": -4.34,
+          "current_price": 444.78
+        }
+      }
+    },
+    {
+      "symbol": "MCD",
+      "name": "麦当劳",
+      "sector": "Unknown",
+      "current_price": 500.9,
+      "periods": {
+        "1year": {
+          "change_percent": 1.79,
+          "current_price": 500.9
+        },
+        "3month": {
+          "change_percent": 0.85,
+          "current_price": 496.25
+        },
+        "1month": {
+          "change_percent": -0.09,
+          "current_price": 491.61
+        },
+        "1week": {
+          "change_percent": -0.87,
+          "current_price": 487.8
+        }
+      }
+    },
+    {
+      "symbol": "NKE",
+      "name": "NKE",
+      "sector": "Unknown",
+      "current_price": 191.45,
+      "periods": {
+        "1year": {
+          "change_percent": 22.83,
+          "current_price": 191.45
+        },
+        "3month": {
+          "change_percent": 16.15,
+          "current_price": 181.04
+        },
+        "1month": {
+          "change_percent": 9.47,
+          "current_price": 170.62
+        },
+        "1week": {
+          "change_percent": 6.02,
+          "current_price": 165.24
+        }
+      }
+    },
+    {
+      "symbol": "COP",
+      "name": "COP",
+      "sector": "Unknown",
+      "current_price": 464.36,
+      "periods": {
+        "1year": {
+          "change_percent": 6.62,
+          "current_price": 464.36
+        },
+        "3month": {
+          "change_percent": 4.36,
+          "current_price": 454.52
+        },
+        "1month": {
+          "change_percent": 2.1,
+          "current_price": 444.67
+        },
+        "1week": {
+          "change_percent": 0.71,
+          "current_price": 438.62
+        }
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "sector": "Unknown",
+      "current_price": 437.6,
+      "periods": {
+        "1year": {
+          "change_percent": 16.98,
+          "current_price": 437.6
+        },
+        "3month": {
+          "change_percent": 11.89,
+          "current_price": 418.58
+        },
+        "1month": {
+          "change_percent": 6.81,
+          "current_price": 399.56
+        },
+        "1week": {
+          "change_percent": 4.1,
+          "current_price": 389.44
+        }
+      }
+    },
+    {
+      "symbol": "HON",
+      "name": "HON",
+      "sector": "Unknown",
+      "current_price": 165.09,
+      "periods": {
+        "1year": {
+          "change_percent": 9.08,
+          "current_price": 165.09
+        },
+        "3month": {
+          "change_percent": 6.15,
+          "current_price": 160.65
+        },
+        "1month": {
+          "change_percent": 3.22,
+          "current_price": 156.21
+        },
+        "1week": {
+          "change_percent": 1.52,
+          "current_price": 153.64
+        }
+      }
+    },
+    {
+      "symbol": "RTX",
+      "name": "RTX",
+      "sector": "Unknown",
+      "current_price": 163.93,
+      "periods": {
+        "1year": {
+          "change_percent": 0.61,
+          "current_price": 163.93
+        },
+        "3month": {
+          "change_percent": -0.01,
+          "current_price": 162.92
+        },
+        "1month": {
+          "change_percent": -0.63,
+          "current_price": 161.9
+        },
+        "1week": {
+          "change_percent": -1.25,
+          "current_price": 160.89
+        }
+      }
+    },
+    {
+      "symbol": "GE",
+      "name": "GE",
+      "sector": "Unknown",
+      "current_price": 113.57,
+      "periods": {
+        "1year": {
+          "change_percent": 22.44,
+          "current_price": 113.57
+        },
+        "3month": {
+          "change_percent": 15.86,
+          "current_price": 107.47
+        },
+        "1month": {
+          "change_percent": 9.29,
+          "current_price": 101.37
+        },
+        "1week": {
+          "change_percent": 5.89,
+          "current_price": 98.22
+        }
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "name": "苹果公司",
+      "sector": "Unknown",
+      "current_price": 206.11,
+      "periods": {
+        "1year": {
+          "change_percent": 7.05,
+          "current_price": 206.11
+        },
+        "3month": {
+          "change_percent": 4.67,
+          "current_price": 201.53
+        },
+        "1month": {
+          "change_percent": 2.3,
+          "current_price": 196.95
+        },
+        "1week": {
+          "change_percent": 0.85,
+          "current_price": 194.18
+        }
+      }
+    },
+    {
+      "symbol": "XOM",
+      "name": "埃克森美孚",
+      "sector": "Unknown",
+      "current_price": 534.58,
+      "periods": {
+        "1year": {
+          "change_percent": 32.04,
+          "current_price": 534.58
+        },
+        "3month": {
+          "change_percent": 22.85,
+          "current_price": 497.36
+        },
+        "1month": {
+          "change_percent": 13.65,
+          "current_price": 460.14
+        },
+        "1week": {
+          "change_percent": 9.03,
+          "current_price": 441.42
+        }
+      }
+    },
+    {
+      "symbol": "BA",
+      "name": "波音",
+      "sector": "Unknown",
+      "current_price": 385.93,
+      "periods": {
+        "1year": {
+          "change_percent": -2.65,
+          "current_price": 385.93
+        },
+        "3month": {
+          "change_percent": -2.38,
+          "current_price": 387.0
+        },
+        "1month": {
+          "change_percent": -2.11,
+          "current_price": 388.06
+        },
+        "1week": {
+          "change_percent": -2.32,
+          "current_price": 387.23
+        }
+      }
+    },
+    {
+      "symbol": "PFE",
+      "name": "辉瑞",
+      "sector": "Unknown",
+      "current_price": 240.49,
+      "periods": {
+        "1year": {
+          "change_percent": 18.4,
+          "current_price": 240.49
+        },
+        "3month": {
+          "change_percent": 12.93,
+          "current_price": 229.37
+        },
+        "1month": {
+          "change_percent": 7.46,
+          "current_price": 218.25
+        },
+        "1week": {
+          "change_percent": 4.57,
+          "current_price": 212.39
+        }
+      }
+    },
+    {
+      "symbol": "BAC",
+      "name": "美国银行",
+      "sector": "Unknown",
+      "current_price": 306.92,
+      "periods": {
+        "1year": {
+          "change_percent": -17.09,
+          "current_price": 306.92
+        },
+        "3month": {
+          "change_percent": -12.88,
+          "current_price": 322.48
+        },
+        "1month": {
+          "change_percent": -8.68,
+          "current_price": 338.05
+        },
+        "1week": {
+          "change_percent": -7.05,
+          "current_price": 344.08
+        }
+      }
+    },
+    {
+      "symbol": "ABT",
+      "name": "ABT",
+      "sector": "Unknown",
+      "current_price": 382.12,
+      "periods": {
+        "1year": {
+          "change_percent": -17.58,
+          "current_price": 382.12
+        },
+        "3month": {
+          "change_percent": -13.24,
+          "current_price": 402.24
+        },
+        "1month": {
+          "change_percent": -8.9,
+          "current_price": 422.36
+        },
+        "1week": {
+          "change_percent": -7.21,
+          "current_price": 430.2
+        }
+      }
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "sector": "Unknown",
+      "current_price": 360.38,
+      "periods": {
+        "1year": {
+          "change_percent": 1.16,
+          "current_price": 360.38
+        },
+        "3month": {
+          "change_percent": 0.39,
+          "current_price": 357.64
+        },
+        "1month": {
+          "change_percent": -0.38,
+          "current_price": 354.89
+        },
+        "1week": {
+          "change_percent": -1.08,
+          "current_price": 352.42
+        }
+      }
+    },
+    {
+      "symbol": "INTC",
+      "name": "英特尔",
+      "sector": "Unknown",
+      "current_price": 389.35,
+      "periods": {
+        "1year": {
+          "change_percent": 33.09,
+          "current_price": 389.35
+        },
+        "3month": {
+          "change_percent": 23.61,
+          "current_price": 361.63
+        },
+        "1month": {
+          "change_percent": 14.13,
+          "current_price": 333.9
+        },
+        "1week": {
+          "change_percent": 9.37,
+          "current_price": 319.98
+        }
+      }
+    },
+    {
+      "symbol": "TMO",
+      "name": "TMO",
+      "sector": "Unknown",
+      "current_price": 97.42,
+      "periods": {
+        "1year": {
+          "change_percent": 27.52,
+          "current_price": 97.42
+        },
+        "3month": {
+          "change_percent": 19.56,
+          "current_price": 91.34
+        },
+        "1month": {
+          "change_percent": 11.6,
+          "current_price": 85.26
+        },
+        "1week": {
+          "change_percent": 7.55,
+          "current_price": 82.17
+        }
+      }
+    },
+    {
+      "symbol": "TMUS",
+      "name": "TMUS",
+      "sector": "Unknown",
+      "current_price": 237.43,
+      "periods": {
+        "1year": {
+          "change_percent": 25.65,
+          "current_price": 237.43
+        },
+        "3month": {
+          "change_percent": 18.2,
+          "current_price": 223.35
+        },
+        "1month": {
+          "change_percent": 10.75,
+          "current_price": 209.28
+        },
+        "1week": {
+          "change_percent": 6.94,
+          "current_price": 202.08
+        }
+      }
+    },
+    {
+      "symbol": "SBUX",
+      "name": "SBUX",
+      "sector": "Unknown",
+      "current_price": 533.04,
+      "periods": {
+        "1year": {
+          "change_percent": 28.04,
+          "current_price": 533.04
+        },
+        "3month": {
+          "change_percent": 19.94,
+          "current_price": 499.31
+        },
+        "1month": {
+          "change_percent": 11.84,
+          "current_price": 465.57
+        },
+        "1week": {
+          "change_percent": 7.72,
+          "current_price": 448.44
+        }
+      }
+    },
+    {
+      "symbol": "CCI",
+      "name": "CCI",
+      "sector": "Unknown",
+      "current_price": 378.56,
+      "periods": {
+        "1year": {
+          "change_percent": 7.83,
+          "current_price": 378.56
+        },
+        "3month": {
+          "change_percent": 5.24,
+          "current_price": 369.47
+        },
+        "1month": {
+          "change_percent": 2.65,
+          "current_price": 360.38
+        },
+        "1week": {
+          "change_percent": 1.11,
+          "current_price": 354.97
+        }
+      }
+    },
+    {
+      "symbol": "LMT",
+      "name": "LMT",
+      "sector": "Unknown",
+      "current_price": 522.39,
+      "periods": {
+        "1year": {
+          "change_percent": 14.24,
+          "current_price": 522.39
+        },
+        "3month": {
+          "change_percent": 9.9,
+          "current_price": 502.55
+        },
+        "1month": {
+          "change_percent": 5.56,
+          "current_price": 482.72
+        },
+        "1week": {
+          "change_percent": 3.21,
+          "current_price": 471.94
+        }
+      }
+    }
+  ]
+}
