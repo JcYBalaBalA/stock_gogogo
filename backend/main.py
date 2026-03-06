@@ -121,6 +121,12 @@ async def get_cache_info(market: str):
     return data_fetcher.get_cache_info(market)
 
 
+@app.get("/api/history/{market}")
+async def get_stocks_history(market: str, period: str = "1y", refresh: bool = Query(False)):
+    """获取股票历史K线数据"""
+    return data_fetcher.get_stocks_history(market, period, force_refresh=refresh)
+
+
 # ============ 主程序入口 ============
 
 if __name__ == "__main__":

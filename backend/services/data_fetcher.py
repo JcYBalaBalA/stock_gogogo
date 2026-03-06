@@ -139,3 +139,27 @@ class DataFetcherService:
     def get_cache_info(self, market: str) -> Dict:
         """获取缓存信息"""
         return self.storage.get_cache_info(market.upper())
+
+    def get_stocks_history(self, market: str, period: str = "1y", force_refresh: bool = False) -> Dict:
+        """获取股票历史K线数据"""
+        market = market.upper()
+
+        # 尝试从缓存加载
+        cached = self.storage.load_history(market, force_refresh)
+        if cached and not force_refresh:
+            return cached
+
+        # 从 API 获取数据
+        print(f"Fetching stocks history for {market}...")
+        history_data = self.yf_service.fetch_all_stocks_history(market, period)
+
+        if history_data:
+            self.storage.save_history(market, history_data)
+            return {
+                "market": market,
+                "period": period,
+                "updated_at": datetime.now().isoformat(),
+                "data": history_data
+            }
+
+        return {"market": market, "period": period, "updated_at": None, "data": {}}

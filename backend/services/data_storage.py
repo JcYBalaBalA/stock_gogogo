@@ -13,10 +13,12 @@ BASE_DIR = Path(__file__).parent.parent
 DATA_DIR = BASE_DIR / "data"
 SECTORS_DIR = DATA_DIR / "sectors"
 STOCKS_DIR = DATA_DIR / "stocks"
+HISTORY_DIR = DATA_DIR / "history"  # 股票历史K线数据
 
 # 确保目录存在
 SECTORS_DIR.mkdir(parents=True, exist_ok=True)
 STOCKS_DIR.mkdir(parents=True, exist_ok=True)
+HISTORY_DIR.mkdir(parents=True, exist_ok=True)
 
 
 class DataStorageService:
@@ -33,6 +35,8 @@ class DataStorageService:
             return STOCKS_DIR / f"{market.lower()}_stocks.json"
         elif data_type == "analysis":
             return DATA_DIR / f"{market.lower()}_analysis.json"
+        elif data_type == "history":
+            return HISTORY_DIR / f"{market.lower()}_history.json"
         raise ValueError(f"Unknown data type: {data_type}")
 
     def _is_cache_valid(self, file_path: Path) -> bool:
@@ -120,6 +124,26 @@ class DataStorageService:
     def load_analysis(self, market: str, force_refresh: bool = False) -> Optional[Dict]:
         """加载分析结果"""
         return self.load_data("analysis", market, force_refresh)
+
+    def save_history(self, market: str, history_data: Dict) -> bool:
+        """保存股票历史K线数据"""
+        try:
+            file_path = self._get_market_file("history", market)
+            output = {
+                "market": market.upper(),
+                "updated_at": datetime.now().isoformat(),
+                "data": history_data
+            }
+            with open(file_path, 'w', encoding='utf-8') as f:
+                json.dump(output, f, ensure_ascii=False, indent=2)
+            return True
+        except Exception as e:
+            print(f"Error saving history: {e}")
+            return False
+
+    def load_history(self, market: str, force_refresh: bool = False) -> Optional[Dict]:
+        """加载股票历史K线数据"""
+        return self.load_data("history", market, force_refresh)
 
     def clear_cache(self, market: str) -> bool:
         """清除指定市场的缓存"""

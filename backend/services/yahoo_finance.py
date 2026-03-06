@@ -179,6 +179,9 @@ class YahooFinanceService:
         base_price = random.uniform(50, 500)
         current_price = base_price * (1 + change / 100)
 
+        # 生成模拟历史K线数据
+        history = self._generate_mock_history(period, base_price, current_price)
+
         # 模拟股票名称映射
         name_map = {
             "AAPL": "苹果公司", "MSFT": "微软", "GOOGL": "Alphabet", "META": "Meta",
@@ -200,8 +203,49 @@ class YahooFinanceService:
             "current_price": round(current_price, 2),
             "start_price": round(base_price, 2),
             "change_percent": round(change, 2),
-            "history": []
+            "history": history
         }
+
+    def _generate_mock_history(self, period: str, start_price: float, end_price: float) -> List[Dict]:
+        """生成模拟历史K线数据"""
+        # 根据周期确定天数
+        days_map = {
+            "1y": 252,   # 1年约252个交易日
+            "3mo": 63,   # 3月约63个交易日
+            "1mo": 21,   # 1月约21个交易日
+            "5d": 5      # 1周5个交易日
+        }
+        days = days_map.get(period, 60)
+
+        history = []
+        current_price = start_price
+        price_step = (end_price - start_price) / days
+
+        for i in range(days):
+            # 加上随机波动
+            volatility = random.uniform(-0.02, 0.02)
+            daily_change = price_step + (current_price * volatility)
+            current_price = max(current_price + daily_change, 1)  # 防止价格变为负数
+
+            # 生成当日的开盘价和收盘价（让它们有差异）
+            open_price = current_price
+            daily_return = random.uniform(-0.03, 0.03)  # 当日涨跌幅 -3% 到 +3%
+            close_price = open_price * (1 + daily_return)
+
+            # 最高价和最低价
+            high_price = max(open_price, close_price) * random.uniform(1.00, 1.02)
+            low_price = min(open_price, close_price) * random.uniform(0.98, 1.00)
+
+            history.append({
+                "date": f"2025-{12-(i//21):02d}-{21-(i%21):02d}" if i < 252 else f"2026-{i//21:02d}-{i%21+1:02d}",
+                "open": round(open_price, 2),
+                "high": round(high_price, 2),
+                "low": round(low_price, 2),
+                "close": round(close_price, 2),
+                "volume": int(random.uniform(1000000, 10000000))
+            })
+
+        return history
 
     def fetch_sector_data(self, market: str, sector: str, period: str = "1y") -> Optional[Dict]:
         """获取板块数据（基于成分股平均）"""
@@ -243,7 +287,7 @@ class YahooFinanceService:
         return result
 
     def fetch_all_stocks_data(self, market: str) -> List[Dict]:
-        """获取所有股票数据"""
+        """获取所有股票数据（不含历史K线）"""
         stocks = self.get_all_stocks(market)
         result = []
         for symbol in stocks:
@@ -271,4 +315,22 @@ class YahooFinanceService:
                     if stock_data["periods"]:
                         result.append(stock_data)
                     break  # 只获取一次基本数据
+        return result
+
+    def fetch_all_stocks_history(self, market: str, period: str = "1y") -> Dict:
+        """获取所有股票的历史K线数据"""
+        stocks = self.get_all_stocks(market)
+        result = {}
+
+        for symbol in stocks:
+            data = self.fetch_stock_data(symbol, period)
+            if data and data.get("history"):
+                result[symbol] = {
+                    "name": data["name"],
+                    "sector": data["sector"],
+                    "history": data["history"]
+                }
+            # 添加延迟避免请求过快
+            time.sleep(random.uniform(0.1, 0.3))
+
         return result

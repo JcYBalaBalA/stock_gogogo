@@ -71,5 +71,14 @@ const API = {
     async getCacheInfo(market) {
         const response = await fetch(`${this.baseUrl}/api/cache/${market}`);
         return await response.json();
+    },
+
+    /**
+     * 获取股票历史K线数据
+     */
+    async getStocksHistory(market, period = '1y', refresh = false) {
+        const url = `${this.baseUrl}/api/history/${market}?period=${period}${refresh ? '&refresh=true' : ''}`;
+        const response = await fetch(url);
+        return await response.json();
     }
 };

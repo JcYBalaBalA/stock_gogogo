@@ -29,54 +29,70 @@
             <button class="time-btn" data-period="1week" onclick="changePeriod('1week')">1周</button>
         </div>
 
-        <!-- 图表区域 -->
-        <div class="charts-container">
-            <!-- 折线图 -->
-            <div class="chart-card">
-                <h3 class="chart-title">板块涨跌走势</h3>
-                <div class="chart-wrapper">
-                    <canvas id="lineChart"></canvas>
-                </div>
+        <!-- 涨跌幅 TOP 区域 - 板块和个股两个维度 -->
+        <div class="top-section">
+            <div class="top-card up-card">
+                <h3 class="section-title">板块涨幅 TOP 8</h3>
+                <ul class="top-list" id="sectorGainers">
+                    <li class="loading"><div class="spinner"></div></li>
+                </ul>
             </div>
-
-            <!-- 热力图 -->
-            <div class="chart-card">
-                <h3 class="chart-title">板块涨跌幅热力图</h3>
-                <div class="chart-wrapper">
-                    <div class="heatmap-container" id="heatmap"></div>
-                </div>
+            <div class="top-card down-card">
+                <h3 class="section-title">板块跌幅 TOP 8</h3>
+                <ul class="top-list" id="sectorLosers">
+                    <li class="loading"><div class="spinner"></div></li>
+                </ul>
+            </div>
+            <div class="top-card up-card">
+                <h3 class="section-title">个股涨幅 TOP 8</h3>
+                <ul class="top-list" id="stockGainers">
+                    <li class="loading"><div class="spinner"></div></li>
+                </ul>
+            </div>
+            <div class="top-card down-card">
+                <h3 class="section-title">个股跌幅 TOP 8</h3>
+                <ul class="top-list" id="stockLosers">
+                    <li class="loading"><div class="spinner"></div></li>
+                </ul>
             </div>
         </div>
 
-        <!-- 分析结果 -->
-        <div class="analysis-section">
-            <h2 class="section-title">投资分析 - <span id="periodLabel">1年</span></h2>
-
-            <div class="analysis-grid">
-                <!-- 最值得投资的板块 -->
-                <div class="analysis-card">
-                    <h3>最值得投资的板块 TOP 5</h3>
-                    <ul class="top-list" id="topSectors">
-                        <li class="loading"><div class="spinner"></div></li>
-                    </ul>
-                </div>
-
-                <!-- 最值得投资的股票 -->
-                <div class="analysis-card">
-                    <h3>最值得投资的股票 TOP 5</h3>
-                    <ul class="top-list" id="topStocks">
-                        <li class="loading"><div class="spinner"></div></li>
-                    </ul>
-                </div>
+        <!-- 板块走势图 -->
+        <div class="chart-section">
+            <h3 class="section-title">各板块走势</h3>
+            <div class="sector-checkboxes" id="sectorCheckboxes"></div>
+            <div class="chart-container">
+                <canvas id="sectorChart"></canvas>
             </div>
+        </div>
+
+        <!-- 个股走势图 -->
+        <div class="chart-section">
+            <h3 class="section-title">个股走势</h3>
+            <div class="sector-select">
+                <label>选择板块：
+                    <select id="sectorSelect" onchange="loadSectorStocks()">
+                        <option value="">请选择板块</option>
+                    </select>
+                </label>
+            </div>
+            <div class="stock-checkboxes" id="stockCheckboxes"></div>
+            <div class="chart-container">
+                <canvas id="stockChart"></canvas>
+            </div>
+        </div>
+
+        <!-- 热力图 -->
+        <div class="chart-section">
+            <h3 class="section-title">板块热力图</h3>
+            <div class="heatmap-container" id="heatmapContainer"></div>
         </div>
     </div>
 
     <script src="/static/js/api.js"></script>
-    <script src="/static/js/chart.js"></script>
-    <script src="/static/js/app.js"></script>
+    <script src="/static/js/chart_v2.js"></script>
+    <script src="/static/js/app_v2.js"></script>
     <script>
-        // 初始化页面
         const app = new StockApp('HK');
         app.init();
     </script>
